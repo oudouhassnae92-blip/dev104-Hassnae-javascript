@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="layout-body">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">&#128100; OFPPT</div>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <span class="user-info" id="headerNom"></span>
+      <button class="btn-deconnect" onclick="deconnecter()">Se Déconnecter</button>
+    </div>
+  </header>
+
+  <!-- NAVIGATION BAR (horizontale) -->
+  <nav class="navbar" id="navbar"></nav>
+
+  <!-- ZONE PRINCIPALE -->
+  <div class="main-area">
+
+    <!-- INDEX (sidebar verticale) -->
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <!-- CONTENT SECTION -->
+    <main class="content" id="contentSection">
+      <!-- Le contenu des pages s'affiche ici -->
+    </main>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div>&#128205; ISTA Hay Salam, Casablanca, Maroc</div>
+    <div class="social-links">
+      <a href="#" title="Facebook">&#128420;</a>
+      <a href="#" title="Instagram">&#128247;</a>
+      <a href="#" title="Twitter">&#128038;</a>
+      <a href="#" title="LinkedIn">&#128188;</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
